@@ -542,9 +542,9 @@
 
 ### Central America
 #### Costa Rica
-|     |     |     |     |     |
-| --- | --- | --- | --- | --- |
-|[Costa Rica.com](https://www.costarica.com/recipes/)|[Costa Rica.org](https://costarica.org/food/recipes/)|[My Tan Feet](https://mytanfeet.com/recipes/)|[Pura Vida Moms](https://www.puravidamoms.com/)|[Recipes from Costa Rica](https://www.recipesfromcostarica.com/)|
+|     |     |     |     |
+| --- | --- | --- | --- |
+|[Costa Rica.com](https://www.costarica.com/recipes/)|[Costa Rica.org](https://costarica.org/food/recipes/)|[My Tan Feet](https://mytanfeet.com/recipes/)|[Pura Vida Moms](https://www.puravidamoms.com/)|
 
 #### El Salvador
 |     |
@@ -561,11 +561,6 @@
 | --- |
 |[Suellen Pineda](https://www.suellenpineda.com/)|
 
-#### Nicaragua
-|     |
-| --- |
-|[Nicagaruan Recipes](https://nicaraguanrecipes.com/)|
-
 ### Europe 
 |     |     |     |     |     |
 | --- | --- | --- | --- | --- |
@@ -575,8 +570,8 @@
 |[Sunday Baker](https://sundaybaker.co/)|
 
 #### Albania 
-|     |     |     |     |     |
-| --- | --- | --- | --- | --- |
+|     |     |     |     |
+| --- | --- | --- | --- |
 |[Kiki's Book of Dreams](http://kikisbookofdreams.blogspot.com/p/recipes.html)|[Mimi's Recipes](https://www.mimisrecipes.com/)|[My Albanian Food](https://www.myalbanianfood.com/)|[Uprooted Abroad](https://uprootedabroad.wordpress.com/tag/recipe/)|
 
 #### Austria
@@ -604,9 +599,9 @@
 |[Find Bulgarian Food](https://www.findbgfood.com/home)|
 
 #### Croatia
-|     |     |     |     |     |
-| --- | --- | --- | --- | --- |
-|[Chasing the Donkey](https://www.chasingthedonkey.com/croatian-recipes-in-english/)|[Croatia Honestly](https://travelhonestly.com/croatian-recipes/)|[Croatia Fest](http://www.croatiafest.org/recipes/)|[Croatian Food](https://croatianfood.eu/)|[Croatia Traveller](https://www.croatiatraveller.com/Recipes/)|
+|     |     |     |     |
+| --- | --- | --- | --- |
+|[Chasing the Donkey](https://www.chasingthedonkey.com/croatian-recipes-in-english/)|[Croatia Honestly](https://travelhonestly.com/croatian-recipes/)|[Croatia Fest](http://www.croatiafest.org/recipes/)|[Croatia Traveller](https://www.croatiatraveller.com/Recipes/)|
 
 #### Cyprus
 |     |     |
@@ -614,8 +609,8 @@
 |[Cyprus Island](https://www.cyprusisland.net/cyprus-cuisine)|[My Cypriot Life](https://mycypriotlife.wordpress.com/)|
 
 #### Czech Republic
-|     |     |     |
-| --- | --- | --- |
+|     |     |
+| --- | --- |
 |[Czech Cookbook](https://www.czechcookbook.com/)|[Cook Like Czechs](https://www.cooklikeczechs.com/)|
 
 #### Denmark
@@ -639,11 +634,10 @@
 | --- | --- | --- | --- | --- |
 |[A Baking Journey](https://www.abakingjourney.com/)|[Bordeaux Kitchen](https://bordeauxkitchen.com/)|[Cerise Cherie](https://rebeccasherrow.com/)|[Chez Le Reve Francais](https://chezlerevefrancais.com/)|[Cuisine Daubery](https://www.cuisinedaubery.com/home_en/)|
 |[Distilleries Provence](https://www.distilleries-provence.com/en/blog/recettes-c2)|[The Everyday French Chef](https://everydayfrenchchef.com/)|[France Just For You](https://www.france-justforyou.com/blog/french-food-wine)|[France This Way](https://www.francethisway.com/frenchfood.php)|[French Cooking Acadamy](https://www.thefrenchcookingacademy.com/recipes)|
-|[French Revolution](http://www.frenchrevolutionfood.com/)|[French Women Don't Get Fat](https://frenchwomendontgetfat.com/)|[Giangi's Kitchen](https://www.giangiskitchen.com/recipe)|[Hertzmann](https://www.hertzmann.com/index/index.php)|[Interfrance](http://www.interfrance.com/cuisines_en.html)|
-|[A Lady in France](https://aladyinfrance.com/)|[La Tartine Gourmande](https://www.latartinegourmande.com/)|[Le Chef's Wife](https://lechefswife.com/)|[Leon Cechenal](https://leoncechenal.com/art-de-vivre/french-food/)|[Love French Food](https://www.lovefrenchfood.com/)|[Mad About Macarons](https://www.madaboutmacarons.com/)|
-|[Mon Petit Four](https://www.monpetitfour.com/recipes/)|[On Rue Tatin](https://onruetatin.com/recipe-archive/)|[Pardon Your French](https://www.pardonyourfrench.com/)|[Simple French Cooking](https://www.simplefrenchcooking.com/)|[Snippets of Paris](https://snippetsofparis.com/category/french-food/)|
-|[Taste France](https://www.tastefrance.com/us/recipes)|[Terres Dazur](https://terres-dazur.com/en/category/recipe-ideas/)|[Traditional French Food](https://www.traditionalfrenchfood.com/)|[Virginie in Provence](https://www.virginieinprovence.com/blog/categories/recipes)|[Wind From the North](https://windfromthenorth.com/category/recipes/)|
-|[Your Guardian Chef](https://yourguardianchef.com/)|
+|[French Revolution](http://www.frenchrevolutionfood.com/)|[French Women Don't Get Fat](https://frenchwomendontgetfat.com/)|[Giangi's Kitchen](https://www.giangiskitchen.com/recipe)|[A Lady in France](https://aladyinfrance.com/)|[La Tartine Gourmande](https://www.latartinegourmande.com/)|
+|[Le Chef's Wife](https://lechefswife.com/)|[Leon Cechenal](https://leoncechenal.com/art-de-vivre/french-food/)|[Love French Food](https://www.lovefrenchfood.com/)|[Mad About Macarons](https://www.madaboutmacarons.com/)|[Mon Petit Four](https://www.monpetitfour.com/recipes/)|
+|[On Rue Tatin](https://onruetatin.com/recipe-archive/)|[Pardon Your French](https://www.pardonyourfrench.com/)|[Snippets of Paris](https://snippetsofparis.com/category/french-food/)|[Taste France](https://www.tastefrance.com/us/recipes)|[Terres Dazur](https://terres-dazur.com/en/category/recipe-ideas/)|
+|[Traditional French Food](https://www.traditionalfrenchfood.com/)|[Wind From the North](https://windfromthenorth.com/category/recipes/)|[Your Guardian Chef](https://yourguardianchef.com/)|
 - ##### Alsace
 |     |
 | --- |
@@ -660,23 +654,18 @@
 |[Kitchen Frau](https://www.kitchenfrau.com/)|[My Best German Recipes](https://mybestgermanrecipes.com/)|[My Dinner](https://mydinner.co.uk/)|[My German Recipes](https://mygerman.recipes/)|[My German Table](https://www.mygermantable.com/)|
 |[Kitchen Lionness](http://kitchenlioness.blogspot.com/)|[The Kitchen Maus](https://www.thekitchenmaus.com/)|[The Oma Way](https://www.theomaway.com/)|[Pretzel and Me](https://pretzelandme.blog/)|[Quick German Recipes](https://www.quick-german-recipes.com/)|
 |[A Sausage Has Two](https://www.asausagehastwo.com/)|
-- ##### Bavaria
-|     |     |
-| --- | --- |
-|[Bavarian Kitchen](http://www.bavariankitchen.com/)|
 
 #### Greece 
 |     |     |     |     |     |
 | --- | --- | --- | --- | --- |
 |[30 Days of Greek Food](https://30daysofgreekfood.com/)|[776 Deluxe](https://776deluxe.com/recipes/)|[California Greek Girl](https://www.californiagreekgirl.com/)|[Cook Like a Greek Blog](https://cooklikeagreekblog.com/)|[Cucina Caruso](https://cucinacaruso.com/)|
 |[Diane Kochilas](https://www.dianekochilas.com/)|[Dimitra's Dishes](https://www.dimitrasdishes.com/)|[Eleni Saltas](https://elenisaltas.com/)|[Foood Love](https://www.fooodlove.com/)|[Greece High Definition](https://www.greecehighdefinition.com/recipes)|
-|[The Greek Chef](https://thegreekchef.us/recipes/)|[Greek City Times](https://greekcitytimes.com/greek-lifestyle-and-events-from-around-the-world/recipes/)|[Greek Cooking Sisters](https://greeksisters.com/)|[Greeker Than Greeks](https://greekerthanthegreeks.com/category/greek-cuisine)|[Greek Food Alchemist](https://greekfoodalchemist.com/)|
-|[Greek Goes Keto](https://www.greekgoesketo.com/)|[The Greek Herald](https://greekherald.com.au/category/lifestyle/food-lifestyle/)|[The Greekish Life](https://www.thegreekishlife.com/eat-and-drink)|[Greek Reporter](https://greekreporter.com/greek-food/)|
-|[Heart Healthy Greek](https://www.hearthealthygreek.com/)|[The Hellenic Odyssey](https://www.thehellenicodyssey.com/)|[iCookGreek](https://en.icookgreek.com/)|[Irini Cooks](https://irinicooks.com/)|[Kali Orexi](https://www.kali-orexi.com.au/)|
-|[Kalofagas](https://www.kalofagas.ca/category/recipes/)|[Kardamas](https://www.kardamas.com/blog/)|[Katerina Kouzina](https://katerinaskouzina.com/)|[Kopiaste](https://www.kopiaste.org/)|[**Kourellas**](https://kourellas.com/recipes/)|
-|[Kytherian Association](https://www.kytherianassociation.com.au/subcommittees/kitchen_recipes.html)|[Lemon & Olives](https://www.lemonandolives.com/)|[Maria Dernikos](https://mariadernikos.com/)|[Marilena's Kitchen](https://www.marilenaskitchen.com/)|[Mia Kouppa](https://miakouppa.com/)|
-|[Mostly Greek](https://mostly-greek.com/)|[My Family's Food Diary](https://myfamilysfooddiary.com/)|[My Greek Dish](https://www.mygreekdish.com/)|[My Greek Salad](https://www.mygreeksalad.com/)|[My Horio](https://myhorio.com/)|
-|[The Olive and the Sea](https://theoliveandthesea.com/)|[OMG Food](https://omgfood.com/)|[The Rado Table](https://theradotable.com/)|[Real Greek Recipes](https://www.realgreekrecipes.com/)|[Socratic Food](http://socraticfood.com/)|
+|[Greek City Times](https://greekcitytimes.com/greek-lifestyle-and-events-from-around-the-world/recipes/)|[Greek Cooking Sisters](https://greeksisters.com/)|[Greek Food Alchemist](https://greekfoodalchemist.com/)|[Greek Goes Keto](https://www.greekgoesketo.com/)|[The Greek Herald](https://greekherald.com.au/category/lifestyle/food-lifestyle/)|
+|[The Greekish Life](https://www.thegreekishlife.com/eat-and-drink)|[Heart Healthy Greek](https://www.hearthealthygreek.com/)|[The Hellenic Odyssey](https://www.thehellenicodyssey.com/)|[iCookGreek](https://en.icookgreek.com/)|[Irini Cooks](https://irinicooks.com/)|
+|[Kali Orexi](https://www.kali-orexi.com.au/)|[Kalofagas](https://www.kalofagas.ca/category/recipes/)|[Kardamas](https://www.kardamas.com/blog/)|[Katerina Kouzina](https://katerinaskouzina.com/)|[Kopiaste](https://www.kopiaste.org/)|
+|[**Kourellas**](https://kourellas.com/recipes/)|[Kytherian Association](https://www.kytherianassociation.com.au/subcommittees/kitchen_recipes.html)|[Lemon & Olives](https://www.lemonandolives.com/)|[Maria Dernikos](https://mariadernikos.com/)|[Marilena's Kitchen](https://www.marilenaskitchen.com/)|
+|[Mia Kouppa](https://miakouppa.com/)|[Mostly Greek](https://mostly-greek.com/)|[My Family's Food Diary](https://myfamilysfooddiary.com/)|[My Greek Dish](https://www.mygreekdish.com/)|[My Greek Salad](https://www.mygreeksalad.com/)|
+|[My Horio](https://myhorio.com/)|[The Olive and the Sea](https://theoliveandthesea.com/)|[OMG Food](https://omgfood.com/)|[The Rado Table](https://theradotable.com/)|[Real Greek Recipes](https://www.realgreekrecipes.com/)|
 |[Souvlaki for the Soul](https://souvlakiforthesoul.com/)|[Sweet Greek](https://mysweetgreek.com/recipe-index/)|[Sympossio](https://www.sympossio.gr/recipes-2/)|[Zorba Book](https://www.zorbabook.com/recipe-home)|
 - ##### Crete
 |     |
@@ -717,11 +706,10 @@
 |[Maria Liberati](https://marialiberati.com/blog2/recipes-articles/)|[Memorie Di Angelina](https://memoriediangelina.com/)|[The Monday Pasta Club](https://www.themondaypastaclub.com/)|[**Mortadella Head**](https://mortadellahead.com/category/recipes/)|[My Italian](https://myitalian.recipes/)|
 |[My Three Seasons](https://www.mythreeseasons.com/)|[Nasuki.Guru](https://www.nasuki.guru/category/nasukis-pantry/all-recipes/)|[Nonna Box](https://www.nonnabox.com/recipes/)|[No Plate Like Home](https://noplatelikehome.com/)|[Our Italian Journey](https://ouritalianjourney.com/)|
 |[Our Italian Table](https://ouritaliantable.com/)|[Pascquale Sciarappa](https://orsararecipes.net/)|[Pasta Grammar](https://www.pastagrammar.com/blog)|[The Pasta Project](https://www.the-pasta-project.com/)|[Pietru Furnar](http://www.pietrufurnar.com/)|
-|[Polenta e Baccala](https://polentaebaccala.com/)|[Proud Italian Cook](https://www.prouditaliancook.com/)|[Recipes from Italy](https://www.recipesfromitaly.com/)|[Rubber Slippers in Italy](https://rubberslippersinitaly.wordpress.com/)|[Sal e Pepe](https://www.salepepe.com/recipes/)|
-|[Sarah's Cucina Bella](https://sarahscucinabella.com/)|[Savoring Italy](https://www.savoringitaly.com/)|[Scordo](http://www.scordo.com/)|[She Loves Biscotti](https://www.shelovesbiscotti.com/)|[Silvia's Cucina](https://silviascucina.net/)|
-|[Sip and Feast](https://www.sipandfeast.com/)|[The Slow Roasted Italian](https://www.theslowroasteditalian.com/)|[Spaghetti Sauce and Meatballs](https://saucesnlove.com/recipes/)|[Spicy Goulash](https://spicygoulash.com/)|[Sugar Love Spices](https://www.sugarlovespices.com/)|
-|[The Tiny Italian](https://thetinyitalian.com/)|[Veroni](https://www.veroni.com/recipes/)|[Very EATalian](http://www.veryeatalian.com/)|[Vincenzo's Plate](https://www.vincenzosplate.com/)|[What's Cookin' Italian Style Cuisine](https://www.whatscookinitalianstylecuisine.com/)|
-|[Your Guardian Chef](https://yourguardianchef.com/)|
+|[Polenta e Baccala](https://polentaebaccala.com/)|[Proud Italian Cook](https://www.prouditaliancook.com/)|[Recipes from Italy](https://www.recipesfromitaly.com/)|[Rubber Slippers in Italy](https://rubberslippersinitaly.wordpress.com/)|[Sarah's Cucina Bella](https://sarahscucinabella.com/)|
+|[Savoring Italy](https://www.savoringitaly.com/)|[Scordo](http://www.scordo.com/)|[She Loves Biscotti](https://www.shelovesbiscotti.com/)|[Silvia's Cucina](https://silviascucina.net/)|[Sip and Feast](https://www.sipandfeast.com/)|
+|[The Slow Roasted Italian](https://www.theslowroasteditalian.com/)|[Spaghetti Sauce and Meatballs](https://saucesnlove.com/recipes/)|[Spicy Goulash](https://spicygoulash.com/)|[Sugar Love Spices](https://www.sugarlovespices.com/)|[The Tiny Italian](https://thetinyitalian.com/)|
+|[Veroni](https://www.veroni.com/recipes/)|[Very EATalian](http://www.veryeatalian.com/)|[Vincenzo's Plate](https://www.vincenzosplate.com/)|[What's Cookin' Italian Style Cuisine](https://www.whatscookinitalianstylecuisine.com/)|[Your Guardian Chef](https://yourguardianchef.com/)|
 - ##### Genoa
 |     |
 | --- |
@@ -759,8 +747,8 @@
 |[Macedonian Cuisine](https://www.macedoniancuisine.com/p/blog-page.html)|
 
 #### Malta
-|     |     |     |
-| --- | --- | --- |
+|     |     |
+| --- | --- |
 |[Apron and Whisk](https://apronandwhisk.com/)|[Maltese Cuisine](https://maltesecuisine.com/)|
 
 #### The Netherlands
@@ -800,8 +788,8 @@
 |[Ocean Retreat](https://www.ocean-retreat.com/eat-drink/)|
 
 #### Romania
-|     |     |     |     |
-| --- | --- | --- | --- |
+|     |     |     |
+| --- | --- | --- |
 |[From Dill to Dracula](http://fromdilltodracula.com/)|[Romanian Cook](https://romaniancook.com/)|[Romanian Food Blog](http://romanianfoodblog.blogspot.com/)|
 
 #### Serbia
