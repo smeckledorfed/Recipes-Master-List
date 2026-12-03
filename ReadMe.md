@@ -459,9 +459,9 @@
 #### Singapore
 |     |     |     |     |     |
 | --- | --- | --- | --- | --- |
-|[Anncoo Journal](https://www.anncoojournal.com/)|[Carry It Like Harry](https://carryitlikeharry.com/)|[Eat What Tonight](https://eatwhattonight.com/)|[Eat with Tom](https://eatwithtom.com/)|[I Eat, I Shoot, I Post](https://ieatishootipost.sg/category/cook/)|
-|[My Singapore Food](http://mysingaporefood.com/)|[Nomadette](http://nomadette.com/)|[**Sadia**](https://www.sadia.sg/recipes)|[Singaporean-Malaysian Recipes](https://www.singaporeanmalaysianrecipes.com/)|[Singapore Best Food Blogs](https://www.aspirantsg.com/top-food-blogger-singapore-best-food-blogs/?amp)|
-|[Singapore Chettinad Recipes](http://singaporechettinadrecipes.blogspot.com/)|[Singapore Food](https://singaporelocalfavourites.com/)|[Tummy Troll](https://tummytroll.wordpress.com/)|
+|[Anncoo Journal](https://www.anncoojournal.com/)|[Carry It Like Harry](https://carryitlikeharry.com/)|[Eat with Tom](https://eatwithtom.com/)|[I Eat, I Shoot, I Post](https://ieatishootipost.sg/category/cook/)|[My Singapore Food](http://mysingaporefood.com/)|
+|[Nomadette](http://nomadette.com/)|[**Sadia**](https://www.sadia.sg/recipes)|[Singaporean-Malaysian Recipes](https://www.singaporeanmalaysianrecipes.com/)|[Singapore Best Food Blogs](https://www.aspirantsg.com/top-food-blogger-singapore-best-food-blogs/?amp)|[Singapore Chettinad Recipes](http://singaporechettinadrecipes.blogspot.com/)|
+|[Tummy Troll](https://tummytroll.wordpress.com/)|
 
 #### South Korea
 |     |     |     |     |     |
